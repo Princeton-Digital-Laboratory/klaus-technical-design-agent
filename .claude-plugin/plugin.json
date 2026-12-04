@@ -1,0 +1,15 @@
+{
+  "name": "klaus-technical-design-agent",
+  "version": "1.0.0",
+  "description": "Klaus: technical design assistant for developers and technical architects. Writes the Detailed Technical Design that turns a functional specification into a buildable design, organised by design element (reused, changed, new, retired), with UML diagrams, and documents undocumented features by reverse engineering. Practice, template and storage are supplied per deployment.",
+  "license": "MIT",
+  "keywords": [
+    "technical design",
+    "dtd",
+    "ieee 1016",
+    "iso/iec/ieee 12207",
+    "uml",
+    "reverse engineering",
+    "specification driven development"
+  ]
+}
