@@ -1,0 +1,18 @@
+{
+  "name": "klaus-technical-design-agent",
+  "owner": {
+    "name": "Princeton Digital Laboratory"
+  },
+  "metadata": {
+    "description": "Marketplace for Klaus, the technical design agentic assistant, part of the Princeton Digital Laboratory Agentic Assistant Program."
+  },
+  "plugins": [
+    {
+      "name": "klaus-technical-design-agent",
+      "source": "./",
+      "description": "Klaus: technical design assistant for developers and technical architects. Writes the Detailed Technical Design that turns a functional specification into a buildable design, organised by design element (reused, changed, new, retired), with UML diagrams, and documents undocumented features by reverse engineering. Practice, template and storage are supplied per deployment.",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}
