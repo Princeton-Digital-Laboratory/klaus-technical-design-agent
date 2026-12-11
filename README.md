@@ -37,6 +37,18 @@ No rendered DTD template, no practice reference, no component catalogue, no glos
 | Organisation configuration | One page in the organisation's store, addressed from `domain_config.md`, written once per organisation | Storage type, codebase platform, catalogue address |
 | Project context | The project | `domain_config.md` (with the project's repository), project open decisions |
 
+## Install
+
+Claude Code:
+
+```
+/plugin install klaus-technical-design-agent --marketplace Princeton-Digital-Laboratory/klaus-technical-design-agent
+```
+
+Claude (chat and Cowork), for a whole Team or Enterprise organisation: an Owner opens Organization settings > Plugins & skills, selects Add > Sync from GitHub, and enters `Princeton-Digital-Laboratory/klaus-technical-design-agent`.
+
+Claude (Cowork), for yourself: on the Plugins page, select Add marketplace and enter `Princeton-Digital-Laboratory/klaus-technical-design-agent`.
+
 ## Setting it up for a project
 
 Nothing to copy. Install the plugin and ask for a DTD. On first use Klaus creates `domain_config.md` in the folder connected to the session from the template in `domain-contract/`, asking where when there is no connected folder or more than one. He then fills it in: he searches the organisation's store for each page he needs, asks you to confirm what he found, and asks for the rest one or two at a time. Organisation values are asked once per organisation and kept on one organisation configuration page in the store; project values are asked once per project. Anything you cannot supply falls back to what the package carries, and the DTD says so.
